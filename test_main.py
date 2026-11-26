@@ -1,6 +1,7 @@
 import unittest
 
-from main import format_gui_table, generate
+from afd.formatacao import format_gui_table
+from afd.pipeline import generate
 
 
 class AutomatonTests(unittest.TestCase):
